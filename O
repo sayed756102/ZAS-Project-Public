@@ -1,6 +1,0 @@
-git init
-git add .
-git commit -m "Initial commit for Hackathon"
-git branch -M main
-git remote add origin [https://github.com/sayed756102/zas-site-translator/new/main/src]
-git push -u origin main
